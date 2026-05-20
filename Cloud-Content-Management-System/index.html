@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Content Management System</title>
+ <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+ <nav>
+   <h1>CMS Builder</h1>
+   <a href="login.html">Login</a>
+ </nav>
+
+ <form action="submitcontentform.jsp" method="POST">
+   <input type="text" name="navItems[]" placeholder="Enter Nav Item">
+   <textarea name="pageContent" placeholder="Write content"></textarea>
+   <input type="text" name="footerContent" placeholder="Footer">
+   <button type="submit">Submit</button>
+ </form>
+
+ <script>
+ function addNavItem() {
+   const input = document.createElement('input');
+   input.type = 'text';
+   input.name = 'navItems[]';
+   document.body.appendChild(input);
+ }
+ </script>
+</body>
+</html>
